@@ -1,16 +1,16 @@
-# inventory_app
+# Inventory App
 
-A new Flutter project.
+A Flutter inventory app using Firebase Firestore with real-time updates.
 
-## Getting Started
+## Features
+- Add, edit, delete inventory items
+- Real-time updates using StreamBuilder
+- Input validation
+- Search functionality
+- Sorting items alphabetically
+- Total inventory quantity display
 
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Tech Stack
+- Flutter
+- Firebase Core
+- Cloud Firestore
