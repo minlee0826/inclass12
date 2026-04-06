@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1047684067689",
+    "project_id": "inventory-app-minlee",
+    "storage_bucket": "inventory-app-minlee.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1047684067689:android:b0c56e358a5acab6b20df8",
+        "android_client_info": {
+          "package_name": "com.example.inventory_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCsgBJSarMCYv7MPxjtw9_KSCP3yuEPSrk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
